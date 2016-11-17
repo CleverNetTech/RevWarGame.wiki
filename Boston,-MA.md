@@ -1,0 +1,1 @@
+Boston is one of the locations planned in the game.
